@@ -1,0 +1,11 @@
+<odoo>
+  <record id="view_leave_sync_tree" model="ir.ui.view">
+    <field name="name">workday.leave.sync.tree</field>
+    <field name="model">workday.leave.sync</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="id"/>
+      </tree>
+    </field>
+  </record>
+</odoo>
